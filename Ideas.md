@@ -17,3 +17,8 @@ Terrain will be an industrial/urban post-apocalyptic setting
 ## Enemies
 * Gun
 * Flamethrower
+* Rockets
+* Lasers
+* Big Hammer
+* Spiders
+* Sword
