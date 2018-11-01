@@ -14,6 +14,10 @@ During 1980 The Singularity destroyed all life on Earth. During this process it 
 ## Terrain
 Terrain will be an industrial/urban post-apocalyptic setting
 
+## Weapons
+* Gun
+* Sword
+
 ## Enemies
 * Gun
 * Flamethrower
