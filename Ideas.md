@@ -1,4 +1,12 @@
-# Robot Hybrid
+# Robot Hybrid Game
+## Name Ideas
+* Hybrizoid
+* Hybridize
+* Assimilate
+* High-brid
+* Swapper
+* Robodize
+
 ## Story
 During 1980 The Singularity destroyed all life on Earth. During this process it was fractured into millions of AI fragments. These fragments attempt to assimilate and become The Singularity again. 
 
