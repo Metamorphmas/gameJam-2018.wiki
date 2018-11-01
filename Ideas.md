@@ -6,7 +6,7 @@
 * Singleplayer
 
 ## Terrain
-Terrain will be a industrial/urban setting
+Terrain will be an industrial/urban post-apocalyptic setting
 
 ## Enemies
 * Jump
