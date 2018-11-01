@@ -3,7 +3,7 @@
 Gameplay consists of killing other robots and assimilating or hybridizing their components. 
 
 ## Terrain
-Terrain will be a industrual/urban setting
+Terrain will be a industrial/urban setting
 
 ## Enemies
 * Jump
